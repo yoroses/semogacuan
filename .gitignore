@@ -1,0 +1,5 @@
+config.cfg
+logs/
+__pycache__/
+*.pyc
+recently_closed.json
